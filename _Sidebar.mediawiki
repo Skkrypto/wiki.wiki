@@ -8,7 +8,7 @@
 - 미분류
 
 **구현체**
-- [비트코인](https://github.com/Skkrypto/wiki/wiki/Bitcoin)
+- [비트코인](https://github.com/Skkrypto/wiki/wiki/ImplementationBitcoin)
 - [이더리움](https://github.com/Skkrypto/wiki/wiki/Ethereum)
 - 미분류
 

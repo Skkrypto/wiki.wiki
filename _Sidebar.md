@@ -9,7 +9,7 @@
 
 **구현체**
 - [비트코인](https://github.com/Skkrypto/wiki/wiki/ImplementationBitcoin)
-- [이더리움](https://github.com/Skkrypto/wiki/wiki/Ethereum)
+- [이더리움](https://github.com/Skkrypto/wiki/wiki/ImplementationEthereum)
 - 미분류
 
 **토큰 이코노미**

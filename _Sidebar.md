@@ -13,3 +13,6 @@
 
 **토큰 이코노미**
 - [미분류](https://github.com/Skkrypto/wiki/wiki/TokenEconomy)
+
+**참고 자료**
+- [미분류](https://github.com/Skkrypto/wiki/wiki/References)

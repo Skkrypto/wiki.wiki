@@ -5,6 +5,7 @@
 - [개념](https://github.com/Skkrypto/wiki/wiki/BlockchainConcepts)
 - 기반 기술
 - [시작하기](https://github.com/Skkrypto/wiki/wiki/BlockchainGuide)
+- 미분류
 
 **구현체**
 - [비트코인](https://github.com/Skkrypto/wiki/wiki/Bitcoin)
@@ -12,4 +13,4 @@
 - 미분류
 
 **토큰 이코노미**
-- 미분류
+- [미분류](https://github.com/Skkrypto/wiki/wiki/TokenEconomy)

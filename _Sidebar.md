@@ -2,7 +2,7 @@
 - [대문](https://github.com/Skkrypto/wiki/wiki/)
 
 **블록체인**
-- 개념
+- [개념](https://github.com/Skkrypto/wiki/wiki/BlockchainConcepts)
 - 기반 기술
 - 시작하기
 

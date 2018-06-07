@@ -7,7 +7,7 @@
 - 시작하기
 
 **구현체**
-- 비트코인
+- [비트코인](https://github.com/Skkrypto/wiki/wiki/Bitcoin)
 - [이더리움](https://github.com/Skkrypto/wiki/wiki/Ethereum)
 
 **토큰 이코노미**

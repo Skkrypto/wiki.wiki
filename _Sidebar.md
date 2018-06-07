@@ -3,7 +3,7 @@
 
 **블록체인**
 - [개념](https://github.com/Skkrypto/wiki/wiki/BlockchainConcepts)
-- 기반 기술
+- [기반 기술](https://github.com/Skkrypto/wiki/wiki/BlockchainBaseTech)
 - [시작하기](https://github.com/Skkrypto/wiki/wiki/BlockchainGuide)
 
 **구현체**

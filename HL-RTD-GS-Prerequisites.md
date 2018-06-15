@@ -7,20 +7,23 @@
 아직 설치가 안되었거나, 혹은 문서의 cURL 명령어를 입력할 때 에러가 발생한다면 최신판의 [cURL](https://curl.haxx.se/download.html) 도구를 설치하자. 
 
 ```Note
-주의: 만약 윈도우 환경이라면 아래의 윈도우 추가 노트를 확인하라.
+만약 윈도우 환경이라면 아래의 윈도우 추가 노트를 확인하라.
 ```
 
-Docker and Docker Compose
-You will need the following installed on the platform on which you will be operating, or developing on (or for), Hyperledger Fabric:
+## Docker and Docker Compose
 
-MacOSX, *nix, or Windows 10: Docker Docker version 17.06.2-ce or greater is required.
-Older versions of Windows: Docker Toolbox - again, Docker version Docker 17.06.2-ce or greater is required.
+당신이 페브릭을 실행할, 혹은 개발 중인 플랫폼에 다음 사항들을 설치해야 한다.
+
+- MacOSX, *nix, or Windows 10: Docker Docker version 17.06.2-ce or greater is required.
+- Older versions of Windows: Docker Toolbox - again, Docker version Docker 17.06.2-ce or greater is required.
+
 You can check the version of Docker you have installed with the following command from a terminal prompt:
 
-docker --version
-Note
+`docker --version`
 
+```Note
 Installing Docker for Mac or Windows, or Docker Toolbox will also install Docker Compose. If you already had Docker installed, you should check that you have Docker Compose version 1.14.0 or greater installed. If not, we recommend that you install a more recent version of Docker.
+```
 
 You can check the version of Docker Compose you have installed with the following command from a terminal prompt:
 

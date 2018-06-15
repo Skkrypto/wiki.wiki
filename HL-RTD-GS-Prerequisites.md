@@ -10,8 +10,6 @@
 주의: 만약 윈도우 환경이라면 아래의 윈도우 추가 노트를 확인하라.
 ```
 
-If you’re on Windows please see the specific note on Windows extras below.
-
 Docker and Docker Compose
 You will need the following installed on the platform on which you will be operating, or developing on (or for), Hyperledger Fabric:
 
